@@ -4597,5 +4597,19 @@
     "contentHash": "5de8532b3c06f4bafea60c23a8b0ff22212f9a0bb9392813e7a8732091678999",
     "analyzedAt": "2026-11-28T04:43:56+00:00",
     "outcome": "outside-window"
+  },
+  {
+    "url": "https://psy.pku.edu.cn/xwzx/xsbg/405023754b6c4081af748d08a7de9917.htm",
+    "sourceName": "北京大学心理与认知科学学院",
+    "contentHash": "41f69d10677f0acf586be0f4780bf8a8602cb4e9c2bb6c278c2a7fb3d9f5a782",
+    "analyzedAt": "2026-11-29T03:43:14+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://psy.pku.edu.cn/xwzx/xsbg/c11bf875d478446787523d184815d506.htm",
+    "sourceName": "北京大学心理与认知科学学院",
+    "contentHash": "7a3886b83349117be6ad6231c4e737879a1c60ba947f6c133071fdab16602134",
+    "analyzedAt": "2026-11-29T03:43:21+00:00",
+    "outcome": "rejected"
   }
 ]

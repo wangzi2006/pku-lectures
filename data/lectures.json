@@ -7656,6 +7656,47 @@
     "publishedAt": "2026-11-21T03:57:34+00:00"
   },
   {
+    "title": "中国极端气候灾害事件的健康风险评估",
+    "titleZh": "中国极端气候灾害事件的健康风险评估",
+    "speaker": "张振宇",
+    "startAt": "2026-12-03T15:30:00+08:00",
+    "endAt": "2026-12-03T17:30:00+08:00",
+    "location": "王克桢楼1113",
+    "campus": "校内",
+    "distanceKm": null,
+    "topic": "医学",
+    "subtopics": [
+      "社会科学"
+    ],
+    "flags": [
+      "cross-disciplinary",
+      "temporal-uncertainty"
+    ],
+    "summary": "北京大学公共卫生学院张振宇副研究员将在心理与认知科学学院作学术报告，主题为中国极端气候灾害事件的健康风险评估。研究以极端气候灾害、人群健康影响、卫生系统韧性与适应策略为主线，基于2016至2023年全国4170余万条住院记录，评估风暴、洪水、热浪等七类极端灾害的健康与医疗影响，量化住院波动、健康损失和经济负担并识别脆弱人群。利用县域数据与倾向得分匹配双重差分方法，揭示灾害健康效应的时空差异与空间溢出，验证卫生系统韧性的缓冲作用。",
+    "reason": "网页明确给出报告题目、报告人、2026年12月3日15:30-17:30及王克桢楼1113地点。",
+    "registrationUrl": "",
+    "eventType": "学术报告",
+    "isPaid": false,
+    "audience": "pku-students",
+    "relevanceScore": 4,
+    "qualityScore": 4,
+    "undergradScore": 3,
+    "prominenceScore": 3,
+    "confidence": 0.9,
+    "region": "北大校内",
+    "policyScore": 3.303,
+    "id": "L199",
+    "status": "published",
+    "sourceName": "北京大学心理与认知科学学院",
+    "sourceUrl": "https://psy.pku.edu.cn/xwzx/xsbg/405023754b6c4081af748d08a7de9917.htm",
+    "verifiedAt": "2026-11-29T03:43:14+00:00",
+    "discoveredAt": "2026-11-29T03:43:14+00:00",
+    "discoveredOn": "2026-11-29",
+    "reviewNotes": "规则分 3.30，通过自动发布门槛",
+    "publicationMode": "automatic",
+    "publishedAt": "2026-11-29T03:43:21+00:00"
+  },
+  {
     "title": "机器学习与数据科学博士生系列论坛（第111期）——A Dimension-Free Bound on the Poincaré Constant of Isotropic Log-Concave Measures",
     "titleZh": "机器学习与数据科学博士生系列论坛（第111期）——各向同性对数凹测度庞加莱常数的无量纲界",
     "speaker": "向彦瑾（北京大学）",
