@@ -4611,5 +4611,26 @@
     "contentHash": "7a3886b83349117be6ad6231c4e737879a1c60ba947f6c133071fdab16602134",
     "analyzedAt": "2026-11-29T03:43:21+00:00",
     "outcome": "rejected"
+  },
+  {
+    "url": "https://math.pku.edu.cn/kxyj/xsbg/tlb/computationaandappliedmath/73614ee16bc6412b95c0a8e179165330.htm",
+    "sourceName": "北京大学数学科学学院",
+    "contentHash": "e9c08e56bca2762b9c19c707e4e8a9d0b5c5796af7ddaab16058d4eff7cd10dc",
+    "analyzedAt": "2026-11-30T04:11:57+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://qzc.tsinghua.edu.cn/info/1074/8424.htm",
+    "sourceName": "清华大学求真书院讲座预告",
+    "contentHash": "c813e94b1f95ca33d9f057e9a399d8733bc01cf1a0a67843667d22e9183230a6",
+    "analyzedAt": "2026-11-30T04:12:00+00:00",
+    "outcome": "outside-window"
+  },
+  {
+    "url": "https://qzc.tsinghua.edu.cn/info/1074/8426.htm",
+    "sourceName": "清华大学求真书院讲座预告",
+    "contentHash": "49458d87844f0eae5d2a3d677af34e74805deef20b77e51f1894d8696acb1a6f",
+    "analyzedAt": "2026-11-30T04:12:03+00:00",
+    "outcome": "outside-window"
   }
 ]

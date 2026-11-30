@@ -7615,6 +7615,48 @@
     "publishedAt": "2026-11-24T09:46:24+00:00"
   },
   {
+    "title": "A neural numerical solver for atmospheric dynamics",
+    "titleZh": "面向大气动力学的神经数值求解器",
+    "speaker": "张美娜（武汉大学）",
+    "startAt": "2026-12-03T12:15:00+08:00",
+    "endAt": "2026-12-03T13:00:00+08:00",
+    "location": "智华楼-四元厅-225",
+    "campus": "校内",
+    "distanceKm": null,
+    "topic": "应用数学",
+    "subtopics": [
+      "计算机与 AI",
+      "物理"
+    ],
+    "flags": [
+      "需报名",
+      "提供午餐"
+    ],
+    "summary": "本报告介绍 DynamicsNet，一个面向大规模大气动力学模拟的神经数值框架。该方法不直接预测未来大气状态，而是在物理方程约束的数值求解框架内引入数据驱动的空间重构，保留传统动力求解器的核心数值流程，并通过显式时间积分支持大气的连续演化。数值实验表明，该方法在降低空间分辨率的同时仍能保持精细时间分辨率与长期积分稳定性，实现准确模拟。报告人张美娜为武汉大学数学与智能研究院博士后，研究方向为大气流体动力学加速算法。",
+    "reason": "网页明确给出讲座时间、地点、报告人与摘要，属于可确认的未来学术报告。",
+    "registrationUrl": "https://v.wjx.cn/vm/hgnMddW.aspx",
+    "eventType": "讨论班",
+    "isPaid": false,
+    "audience": "pku-students",
+    "relevanceScore": 4,
+    "qualityScore": 4,
+    "undergradScore": 2,
+    "prominenceScore": 2,
+    "confidence": 0.9,
+    "region": "北大校内",
+    "policyScore": 3.366,
+    "id": "L200",
+    "status": "published",
+    "sourceName": "北京大学数学科学学院",
+    "sourceUrl": "https://math.pku.edu.cn/kxyj/xsbg/tlb/computationaandappliedmath/73614ee16bc6412b95c0a8e179165330.htm",
+    "verifiedAt": "2026-11-30T04:11:57+00:00",
+    "discoveredAt": "2026-11-30T04:11:57+00:00",
+    "discoveredOn": "2026-11-30",
+    "reviewNotes": "规则分 3.37，通过自动发布门槛",
+    "publicationMode": "automatic",
+    "publishedAt": "2026-11-30T04:12:03+00:00"
+  },
+  {
     "title": "Some recent advances on regression analysis of failure time data",
     "titleZh": "失效时间数据回归分析的一些最新进展",
     "speaker": "孙建国（南方科技大学）",
