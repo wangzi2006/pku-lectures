@@ -4674,5 +4674,54 @@
     "contentHash": "78cf895d5d873bf0a030a4b42b2ed3984bf28bfc6d24dfbe50568cdacd378f35",
     "analyzedAt": "2026-12-01T11:45:33+00:00",
     "outcome": "pending"
+  },
+  {
+    "url": "https://bicmr.pku.edu.cn/cn/content/show/43-4086.html",
+    "sourceName": "北京国际数学研究中心",
+    "contentHash": "e2a319df7bf40c6a513197336e3514d837850f285c2092f032db1fa26a0b335d",
+    "analyzedAt": "2026-12-02T18:12:27+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://math.pku.edu.cn/kxyj/xsbg/tlb/probabilityandstatistics/f5b9fca535284a96ac327e12551a9b9b.htm",
+    "sourceName": "北京大学数学科学学院",
+    "contentHash": "11f94bdff1622359c439489a3606b6d752b1eff25a2ed855d502c5d89271d59f",
+    "analyzedAt": "2026-12-02T18:12:30+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://www.aais.pku.edu.cn/info/1356/21511.htm",
+    "sourceName": "北京大学人工智能研究院",
+    "contentHash": "fc0bc36fcc86c9f10e06ef557850c380026f1e399a2938d9ffc6b97b5339f8b9",
+    "analyzedAt": "2026-12-02T18:12:33+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://phil.pku.edu.cn/xwgg/tzgg/fe8541595fb24fb4a105a2bd56dfc82e.htm",
+    "sourceName": "北京大学哲学系宗教学系学术信息",
+    "contentHash": "e3c4906513f231ffd2796a6b2f1e77b79c4f3f4858d5af447fd07230582d99a2",
+    "analyzedAt": "2026-12-02T18:12:37+00:00",
+    "outcome": "non-event"
+  },
+  {
+    "url": "https://archaeology.pku.edu.cn/info/1031/44695.htm",
+    "sourceName": "北京大学考古文博学院讲座会议",
+    "contentHash": "1fc2890c4f077e08756211f48fa9c626ffc06a2218d1f7dff3d5cfe31a8d34f2",
+    "analyzedAt": "2026-12-02T18:12:40+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://bicmr.pku.edu.cn/cn/content/show/46-4089.html",
+    "sourceName": "北京国际数学研究中心",
+    "contentHash": "b6910a029bdb849a2c9ab306bf0c7204e9d28da627e6824451b18ddfe725b53b",
+    "analyzedAt": "2026-12-02T18:12:44+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://phil.pku.edu.cn/xwgg/tzgg/ae95efcf938546ee9c6317f34bfb8eb0.htm",
+    "sourceName": "北京大学哲学系宗教学系学术信息",
+    "contentHash": "f428abeccf7da386ab5e92122ea1ce0831477d9f6090c30c60369d246949d637",
+    "analyzedAt": "2026-12-02T18:12:46+00:00",
+    "outcome": "non-event"
   }
 ]
