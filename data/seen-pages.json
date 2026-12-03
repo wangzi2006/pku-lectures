@@ -4723,5 +4723,33 @@
     "contentHash": "f428abeccf7da386ab5e92122ea1ce0831477d9f6090c30c60369d246949d637",
     "analyzedAt": "2026-12-02T18:12:46+00:00",
     "outcome": "non-event"
+  },
+  {
+    "url": "https://bicmr.pku.edu.cn/cn/content/show/18-4090.html",
+    "sourceName": "北京国际数学研究中心",
+    "contentHash": "9988f1226ad37ecf6dd968d21906f22f372d22589a2c8a18b54bcd9058a8b1a6",
+    "analyzedAt": "2026-12-03T22:05:32+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://math.pku.edu.cn/kxyj/xsbg/tlb/probabilityandstatistics/b5978074b4aa4de3a0a71174f11dc1cc.htm",
+    "sourceName": "北京大学数学科学学院",
+    "contentHash": "68b5a3684bae44fcecb7ae9a0ddb16a25b9ef3721ed96ead2d5a1a37f5fa91a8",
+    "analyzedAt": "2026-12-03T22:05:35+00:00",
+    "outcome": "pending"
+  },
+  {
+    "url": "https://nbic.pku.edu.cn/xwdt/e2a1edd2759a46658877aeeb3e5090a7.htm",
+    "sourceName": "北京大学国家生物医学成像科学中心",
+    "contentHash": "5b588e99da13ee879a3b9a35d0cfd1c1589b01abab65b2a230419f79e1d59f8d",
+    "analyzedAt": "2026-12-03T22:05:37+00:00",
+    "outcome": "non-event"
+  },
+  {
+    "url": "https://math.pku.edu.cn/kxyj/xsbg/tlb/geometricanalysis/af06be78d7934042bb8b194c89dc8cc9.htm",
+    "sourceName": "北京大学数学科学学院",
+    "contentHash": "16880eb3b1365cd9200ab121a343a92f03a9e4bfc2ebc2d10149d31b2acf8815",
+    "analyzedAt": "2026-12-03T22:05:40+00:00",
+    "outcome": "pending"
   }
 ]
