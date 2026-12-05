@@ -176,6 +176,10 @@ async function createIssue(repository, token, article) {
 export async function run({ configPath, statePath, dryRun = false }) {
   const config = readJson(configPath, null);
   if (!config) throw new Error(`无法读取配置：${configPath}`);
+  if (config.enabled === false) {
+    console.log("公众号采集已停用。");
+    return 0;
+  }
   const token = String(process.env.PKU_LECTURES_GITHUB_TOKEN || "").trim();
   if (!dryRun && !token) throw new Error("尚未配置本机 GitHub Token");
 

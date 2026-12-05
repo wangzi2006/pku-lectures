@@ -2,7 +2,7 @@
 
 ## Purpose
 
-`pku-lectures` is a public, rule-filtered board for upcoming lectures at PKU and nearby areas.
+`pku-lectures` is a frozen public archive of the lecture board that operated at PKU and nearby areas.
 
 ## Run and verify
 
@@ -14,8 +14,8 @@
 ## Stack
 
 - React 19 + TypeScript + vinext, exported as a static GitHub Pages site.
-- Python pipelines and GitHub Actions handle crawling, automatic publication, source review, feedback, and data writes.
-- A Windows PowerShell/Node bridge sends local WeRSS discoveries to GitHub Issues.
+- Python pipelines and the local WeRSS bridge are retained only as historical implementation code.
+- GitHub Pages serves the frozen site; no workflow crawls, imports, reviews, or writes data.
 
 ## Sources of truth
 
@@ -29,10 +29,11 @@
 - Never commit API keys, GitHub tokens, WeChat cookies, QR sessions, or copied article bodies.
 - Keep local credentials under `%LOCALAPPDATA%\pku-lectures`; only metadata and original links may reach Issues.
 - Preserve short sequential IDs (`L001`, `S001`) and 0–1 confidence values.
-- Lecture publication is automatic after deterministic hard exclusions, thresholds, time-window checks, and deduplication. New sources remain Owner-gated.
+- Do not run the crawler, WeChat importer, or local bridge unless the Owner explicitly reactivates the project.
+- Preserve the current frontend and frozen data unless the Owner explicitly requests a change.
 
 ## Current state
 
-- Pages deploys the latest `main` after human pushes and successful daily, WeChat intake, source-review, and settings workflows.
-- The local WeRSS task covers six approved accounts at 08:17 daily; the Windows bridge checks at 08:27. A successful empty bridge run does not prove WeRSS fetched articles.
-- Next operational checks: confirm the next automated data update triggers Pages, and verify one real WeRSS article reaches a `[公众号文章]` Issue and appears on the public site when it passes the fixed rules.
+- Automated lecture and WeChat updates stopped on 2026-12-05.
+- `local_bridge/config.json` disables the bridge, and its installer only disables any legacy scheduled task.
+- Pages deploys only after an explicit push to `main` or manual workflow dispatch.

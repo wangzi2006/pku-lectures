@@ -3,6 +3,12 @@ $ErrorActionPreference = "Stop"
 [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false)
 $OutputEncoding = [Console]::OutputEncoding
 
+$bridgeConfig = Get-Content -LiteralPath (Join-Path $PSScriptRoot "config.json") -Raw | ConvertFrom-Json
+if ($bridgeConfig.enabled -eq $false) {
+    Write-Host "WeChat collection is disabled."
+    exit 0
+}
+
 $localDir = Join-Path $env:LOCALAPPDATA "pku-lectures"
 $secretPath = Join-Path $localDir "github-token.dpapi"
 $nodePathFile = Join-Path $localDir "node-path.txt"
